@@ -235,7 +235,9 @@ hand.
 Claude Code opened in this repo offers a project `blowhorn` MCP server from
 the generated root `.mcp.json`. That
 server is the hosted one at `https://mcp.blowhorn.ai`. Sign in with
-OAuth when the client asks.
+OAuth when the client asks. The committed `.claude/settings.json` and
+`.claude/hooks/no-ai-attribution.sh` keep every Claude Code session here,
+local and cloud, from adding AI attribution to commits and PRs.
 
 ## Claude plugin directory
 
