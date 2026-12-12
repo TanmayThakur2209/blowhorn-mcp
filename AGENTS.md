@@ -105,6 +105,13 @@ Notes for coding agents working in this repo.
   is optional. Never cut a desktop
   DMG from this repository, and never trigger a Cloud or schemas release
   from here.
+- **No AI attribution**: commits, PR titles and bodies, comments and merge
+  commits carry no AI tool attribution (no co-author or sign-off trailer
+  naming an AI tool, no "Generated with" footer, no session link) and no AI
+  tool identity as author or committer. Commits are signed off (DCO) by the
+  human author. This is enforced for Claude Code sessions, local and cloud,
+  by `.claude/hooks/no-ai-attribution.sh` and the `attribution` keys in
+  `.claude/settings.json`.
 - **Tests** run behavior (execute scripts and the launcher, parse output);
   never grep source code.
 - **Project MCP server**: Claude Code in this repo offers a project
